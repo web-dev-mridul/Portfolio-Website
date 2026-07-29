@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <!-- bootstrap link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- remix icon cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <!-- external link -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-dark">
+    <!-- navbar start-->
+    <section class="sticky-top mt-3">
+      <div class="container-fluid">
+        <div class="row">
+          <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+            <div class="container-fluid">
+              <!-- brand -->
+              <a class="navbar-brand" href="#">Navbar</a>
+              <!-- hamburger menu for phone -->
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <!-- links -->
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+                  <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="index.html"
+                      >Home</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="about-us.html">About Us</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="contact-us.html">Contact Us</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active" href="service.html">Service</a>
+                  </li>
+                </ul>
+                <!-- search bar -->
+                <form class="d-flex" role="search">
+                  <input
+                    class="form-control me-2"
+                    type="search"
+                    placeholder="Search"
+                    aria-label="Search"
+                  />
+                  <button class="btn btn-outline-warning" type="submit">
+                    Search
+                  </button>
+                </form>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </section>
+    <!-- navbar end -->
+    <!-- banner start -->
+    <section class="mt-3">
+      <div class="container-fluid">
+        <div class="row banner-title">
+          <div class="d-flex justify-content-center align-items-center">
+            <h1>Services</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- banner end -->
+    <!-- Service start -->
+    <section class="mt-5">
+      <div class="container px-0">
+        <div class="mission-vision-title text-center">
+          <h2><span class="about-title text-light">Services</span></h2>
+        </div>
+        <div class="row mt-5 g-3">
+          <!-- card 1 -->
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <div class="card mission-card-1 border border-warning">
+              <div
+                class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+              >
+                <i class="ri-macbook-line service-icon"></i>
+                <h5 class="card-title m-0">Web Design</h5>
+                <p class="card-text mb-0 mt-2">
+                  Modern and responsive website design using <br />latest UI/UX
+                  trends.
+                </p>
+                <button class="my-2">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <!-- card 2 -->
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <div class="card mission-card-1 border border-warning">
+              <div
+                class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+              >
+                <i class="ri-settings-2-line service-icon"></i>
+                <h5 class="card-title m-0">Wev Development</h5>
+                <p class="card-text mt-2 mb-0">
+                  Dynamic and functional websites using HTML,<br />
+                  CSS and Javascript.
+                </p>
+                <button class="my-2">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <!-- card 3 -->
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <div class="card mission-card-1 border border-warning">
+              <div
+                class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+              >
+                <i class="ri-smartphone-line service-icon"></i>
+                <h5 class="card-title m-0">Responsive Design</h5>
+                <p class="card-text mb-0 mt-2">
+                  Device friendly layout that work perfectly on Mobile, Desktop,
+                  Tab.
+                </p>
+                <button class="my-2">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <!-- card 4 -->
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <div class="card mission-card-1 border border-warning">
+              <div
+                class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+              >
+                <i class="ri-line-chart-fill service-icon"></i>
+                <h5 class="card-title m-0">SEO</h5>
+                <p class="card-text mb-0 mt-2">
+                  Improve your search engine ranking and online visibility.
+                </p>
+                <button class="my-2">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <!-- card 5 -->
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <div class="card mission-card-1 border border-warning">
+              <div
+                class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+              >
+                <i class="ri-briefcase-4-line service-icon"></i>
+                <h5 class="card-title m-0">Digital Marketing</h5>
+                <p class="card-text mt-2 mb-0">
+                  Grow your bussiness through targeted marketing campaigns.
+                </p>
+                <button class="my-2">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <!-- card 6 -->
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <div class="card mission-card-1 border border-warning">
+              <div
+                class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+              >
+                <i class="ri-server-line service-icon"></i>
+                <h5 class="card-title m-0">Cloud Solutions</h5>
+                <p class="card-text mb-0 mt-2">
+                  Secure cloud infrastructure and scalable hosting services.
+                </p>
+                <button class="my-2">Learn More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Service end -->
+    <!-- trusted clients start -->
+    <section>
+      <div class="container mt-5">
+        <!-- title -->
+        <div class="col-sm-12 col-md-12 col-lg-12 text-center">
+          <h2>
+            <span class="about-title text-light">Trusted Clients</span>
+          </h2>
+        </div>
+        <div class="row mt-5 m-0 g-5">
+          <!-- cards -->
+          <!-- card 1 -->
+          <div class="col-sm-12 col-md-12 col-lg-3">
+            <div
+              class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+            >
+              <img
+                src="Image/apple (1).png"
+                alt="Apple inc"
+                width="50%"
+                height="70%"
+              />
+              <h5 class="text-light mt-3">Apple Inc.</h5>
+            </div>
+          </div>
+          <!-- card 2 -->
+          <div class="col-sm-12 col-md-12 col-lg-3">
+            <div
+              class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+            >
+              <img
+                src="Image/search.png"
+                alt="Google LLC"
+                width="50%"
+                height="70%"
+              />
+              <h5 class="text-light mt-3">Google LLC</h5>
+            </div>
+          </div>
+          <!-- card 3 -->
+          <div class="col-sm-12 col-md-12 col-lg-3">
+            <div
+              class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+            >
+              <img
+                src="Image/meta.png"
+                alt="Meta Corp."
+                width="50%"
+                height="70%"
+              />
+              <h5 class="text-light mt-3">Meta Corporation</h5>
+            </div>
+          </div>
+          <!-- card 4 -->
+          <div class="col-sm-12 col-md-12 col-lg-3">
+            <div
+              class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+            >
+              <img
+                src="Image/microsoft.png"
+                alt="Microsoft Corp."
+                width="50%"
+                height="70%"
+              />
+              <h5 class="text-light mt-3">Microsoft Corporation</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- trusted clients end -->
+    <!-- faq start -->
+    <section>
+      <div class="container px-0 mt-5">
+        <div class="col-sm-12 col-md-12 col-lg-12 text-center">
+          <h2>
+            <span class="about-title text-light"
+              >Frequently Asked Questions</span
+            >
+          </h2>
+        </div>
+        <div class="row col-sm-12 col-md-12 col-lg-12 ms-0">
+          <div
+            class="accordion accordion-flush mt-5 container-fluid px-0"
+            id="accordionFlushExample"
+          >
+            <!-- question 1 -->
+            <div class="faq-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseOne"
+                  aria-expanded="false"
+                  aria-controls="flush-collapseOne"
+                >
+                  1. What services do you provide?
+                </button>
+              </h2>
+              <div
+                id="flush-collapseOne"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionFlushExample"
+              >
+                <div class="accordion-body">
+                  We provide Web Development, UI/UX design, SEO, Digital
+                  Marketing, Cloud Solutions and Mobile App Development.
+                </div>
+              </div>
+            </div>
+            <!-- question 2 -->
+            <div class="faq-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="flush-collapseTwo"
+                >
+                  2. How long does a website development project take?
+                </button>
+              </h2>
+              <div
+                id="flush-collapseTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionFlushExample"
+              >
+                <div class="accordion-body">
+                  For a modern, clean and user friendly website design it
+                  usually take about a week.
+                </div>
+              </div>
+            </div>
+            <!-- question 3 -->
+            <div class="faq-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseThree"
+                  aria-expanded="false"
+                  aria-controls="flush-collapseThree"
+                >
+                  3. Do you provide website maintenance?
+                </button>
+              </h2>
+              <div
+                id="flush-collapseThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionFlushExample"
+              >
+                <div class="accordion-body">
+                  Yes, of course. We provide our clients every maintenance care
+                  they need.
+                </div>
+              </div>
+            </div>
+            <!-- question 4 -->
+            <div class="faq-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseFour"
+                  aria-expanded="false"
+                  aria-controls="flush-collapseFour"
+                >
+                  4. Can you redesign my existing website?
+                </button>
+              </h2>
+              <div
+                id="flush-collapseFour"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionFlushExample"
+              >
+                <div class="accordion-body">Yes, we can.</div>
+              </div>
+            </div>
+            <!-- question 5 -->
+            <div class="faq-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseFive"
+                  aria-expanded="false"
+                  aria-controls="flush-collapseFive"
+                >
+                  5. How can I contact your team?
+                </button>
+              </h2>
+              <div
+                id="flush-collapseFive"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionFlushExample"
+              >
+                <div class="accordion-body">
+                  You can contact us through email, call, website or by visiting
+                  us in-person.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- faq end -->
+    <!-- footer start -->
+    <footer class="mt-5 footer-section">
+      <div class="container px-0">
+        <div class="row">
+          <div class="col-sm-12 sol-md-12 col-lg-12 text-warning">
+            <p class="m-0 py-2">&copy; Developed By Mridul Hasan</p>
+            <p id="footerdate"></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="main.js"></script>
+  </body>
+</html>

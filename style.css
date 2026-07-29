@@ -1,0 +1,185 @@
+/* =============index start============= */
+/* about me start */
+.navbar-nav a{
+    transition: all ease;
+}
+.navbar-nav a:hover{
+    background-color: gold;
+    color: black;
+    border-radius: 18px;
+}
+.name{
+    color: gold;
+}
+.about-title{
+    border-radius: 3px;
+    border-bottom: 3px solid gold;
+    font-size: 46px;
+    font-weight: 700;
+}
+.about-icons{
+    font-size: 30px;
+}
+.mission-card-1{
+    height: 200px;
+    transition: all 0.3s ease;
+    background-color: rgb(33, 37, 41);
+    color: rgb(248, 249, 250);
+}
+.mission-card-1:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 15px 5px gold;
+}
+.service-icon{
+    font-size: 40px;
+}
+.client-image{
+    border-radius: 50%
+}
+/* index end */
+
+
+/* about us start */
+.banner-title{
+    background-image: url(Image/about-page.jpg);
+    background-repeat: no-repeat;
+    height: 500px;
+    background-size: 100% 100%;
+}
+.banner-title h1{
+    color: gold;
+}
+.article-content{
+    color: white;
+}
+.article-content h5{
+    color: gold;
+}
+div button{
+    border: 1px solid gold;
+    border-radius: 32px;
+    height: 40px;
+    width: 140px;
+    background-color: transparent;
+    color: white;
+    transition: all 0.3s ease;
+}
+div button:hover{
+    background-color: gold;
+    color: black;
+}
+.old-client{
+    color: gold;
+}
+.language{
+    color: white;
+}
+.prog-bar{
+    border: 1px solid gold;
+    height: 20px;
+    width: 100%;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+
+    .fill-1{
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    height: 14px;
+    width: 100%;
+    border-radius: 10px;
+    background-color: gold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    .fill-2{
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    height: 14px;
+    width: 80%;
+    border-radius: 10px;
+    background-color: gold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    .fill-3{
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    height: 14px;
+    width: 10%;
+    border-radius: 10px;
+    background-color: gold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+}
+/* about us end */
+/* contact us start */
+.form-body{
+    margin: 0px;
+    padding: 0px 100px;
+    box-sizing: border-box;
+    border: 3px solid gold;
+    border-radius: 10px;
+    color: white;
+
+    p{
+        margin: 0px;
+        padding: 0px;
+    }
+    .input-1{
+    border: 1px solid gold;
+    border-radius: 5px;
+    background-color: transparent;
+    width: 100%;
+    color: white;
+    }
+    #message{
+    border: 1px solid gold;
+    border-radius: 5px;
+    background-color: transparent;
+    width: 100%;
+    height: 100px;    
+    color: white;
+    }
+    .submit-button{
+    margin: 0 20%;
+    border: 1px solid gold;
+    border-radius: 5px;
+    height: 30px;
+    width: 60%;
+    background-color: transparent;
+    color: white;
+    transition: all 0.3s ease;        
+    }
+    .submit-button:hover{
+    background-color: gold;
+    color: black;        
+    }
+
+}
+/* contact us end */
+/* portfolio start */
+
+/* portfolio end */
+/* service start */
+.faq-item{
+    background-color: gold;
+    color: black;
+}
+/* service end */
+
+
+/* footer start */
+.footer-section{
+    font-size: 18px;
+    text-align: center;
+}
+/* footer end */

@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <!-- bootstrap link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- remix icon cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <!-- external link -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-dark">
+    <!-- navbar start-->
+    <section class="sticky-top mt-3">
+      <div class="container-fluid">
+        <div class="row">
+          <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+            <div class="container-fluid">
+              <!-- brand -->
+              <a class="navbar-brand" href="#">Navbar</a>
+              <!-- hamburger menu for phone -->
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <!-- links -->
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+                  <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="index.html"
+                      >Home</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active" href="about-us.html">About Us</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="contact-us.html">Contact Us</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="service.html">Service</a>
+                  </li>
+                </ul>
+                <!-- search bar -->
+                <form class="d-flex" role="search">
+                  <input
+                    class="form-control me-2"
+                    type="search"
+                    placeholder="Search"
+                    aria-label="Search"
+                  />
+                  <button class="btn btn-outline-warning" type="submit">
+                    Search
+                  </button>
+                </form>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </section>
+    <!-- navbar end -->
+    <!-- banner start -->
+    <section class="mt-3">
+      <div class="container-fluid">
+        <div class="row banner-title">
+          <div class="d-flex justify-content-center align-items-center">
+          <h1>About Me Page</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- banner end -->
+    <!-- article start -->
+    <section class="mt-3">
+      <div class="container">
+        <div class="row">
+          <!-- image -->
+          <div class="col-lg-4 col-sm-12 col-md-12 px-0">
+            <img src="Image/me.jpg" alt="blog" class="img-fluid" />
+          </div>
+          <!-- content -->
+          <div class="col-lg-8 col-sm-12 col-md-12 ps-5 d-flex flex-wrap align-content-center">
+            <div class="article-content">
+              <h3>Personal Biography</h3>
+              <h5>Web Developer & IT Support Specialist</h5>
+
+              <p class="article-content mt-4">
+                I am a dedicated and passionate web developer with strong skills
+                in HTML, CSS, Javascript and modern web technologies. I love
+                building clean, responsive and user friendly websites.
+              </p>
+              <p>
+                <b>Name:</b> Luca Modric<br />
+                <b>Experience:</b> 2+ Years<br />
+                <b>Email:</b> modric@example.com<br />
+                <b>Location:</b> Russia<br />
+              </p>
+              <button>Download CV</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- article end -->
+    <!-- old client start -->
+    <section>
+      <div class="container mt-5">
+        <div class="row">
+          <!-- title -->
+          <div class="text-center">
+            <h2>
+              <span class="about-title text-light">Existing Client</span>
+            </h2>
+          </div>
+          <!-- card 1 -->
+          <div class="col-sm-12 col-md-12 col-lg-12 mt-5 p-0">
+            <div class="row g-4">
+              <!-- card 1 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/tik-tok.png"
+                      alt="image 1"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">TikTok</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- card 2 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/apple (1).png"
+                      alt="image 2"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">Apple</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- card 3 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/search.png"
+                      alt="image 3"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">Google</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- card 4 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/client-4.jpg"
+                      alt="image 4"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">B.M.W</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- card 5 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/client-5.jpg"
+                      alt="image 5"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">B.O.L.T</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- card 6 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/client-6.jpg"
+                      alt="image 6"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">Nissan</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- card 7 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/spotify.png"
+                      alt="image 6"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">Spotify</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- card 8 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/social.png"
+                      alt="image 6"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">Amazon</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- card 9 -->
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="card mission-card-1 border border-warning">
+                  <div
+                    class="card-body p-0 d-flex flex-column justify-content-evenly align-items-center text-center"
+                  >
+                    <img
+                      src="Image/telegram.png"
+                      alt="image 6"
+                      class="client-image"
+                      width="60px"
+                      height="60px"
+                    />
+                    <h5 class="card-title m-0">Telegram</h5>
+                    <h6 class="card-subtitle m-0 text-light-subtle">
+                      5/5 well done
+                    </h6>
+                    <em class="mb-1"
+                      >"Excellent service and very professional work. My wesite
+                      looks amazing and works perfectly."</em
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- old client end -->
+    <!-- skill start -->
+    <section>
+      <!-- title -->
+      <div class="container mt-5">
+        <div class="row">
+          <div class="text-center">
+            <h2>
+              <span class="about-title text-light">Skill's</span>
+            </h2>
+          </div>
+          <!-- progress bar -->
+          <div class="col-sm-12 col-md-12 col-lg-12 mt-5 px-0">
+            <p class="language m-0">HTML</p>
+            <div class="prog-bar"><div class="fill-1"><b>100%</b></div></div>
+            <p class="language mt-3 mb-0">CSS</p>
+            <div class="prog-bar"><div class="fill-2"><b>80%</b></div></div>
+            <p class="language mt-3 mb-0">JAVASCRIPT</p>
+            <div class="prog-bar"><div class="fill-3"><b>10%</b></div></div>                        
+            
+            </div>
+          </div>
+      </div>
+    </section>
+    <!-- skill end -->
+    <!-- footer start -->
+    <footer class="mt-5 footer-section">
+      <div class="container px-0">
+        <div class="row">
+          <div class="col-sm-12 sol-md-12 col-lg-12 text-warning">
+            <p class="m-0 py-2">&copy; Developed By Mridul Hasan</p>
+            <p id="footerdate"></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="main.js"></script>
+  </body>
+</html>
